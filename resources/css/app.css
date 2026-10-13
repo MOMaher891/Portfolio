@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-display: 'Outfit', sans-serif;
+
+    /* Architectural Warm Minimalism Palette */
+    --color-sand-50: #faf7f2;
+    --color-sand-100: #f5efe6;
+    --color-sand-200: #ebdcc9;
+    --color-sand-300: #decbaf;
+    --color-sand-400: #cca882;
+    --color-sand-500: #b58e65;
+
+    --color-taupe-50: #f7f6f5;
+    --color-taupe-100: #edebe8;
+    --color-taupe-200: #dedad4;
+    --color-taupe-300: #c2bcb2;
+    --color-taupe-400: #9e9587;
+    --color-taupe-500: #7e7568;
+    --color-taupe-600: #655d52;
+    --color-taupe-700: #4f483f;
+
+    --color-charcoal-700: #332f2b;
+    --color-charcoal-800: #26221f;
+    --color-charcoal-900: #1a1715;
+    --color-charcoal-950: #12100f;
+}
+
+/* Custom smooth scrolling and scrollbar */
+html {
+    scroll-behavior: smooth;
+    background-color: var(--color-sand-50);
+    color: var(--color-charcoal-900);
+}
+
+/* Arabic typography overrides when dir="rtl" */
+[dir="rtl"] {
+    font-family: 'Tajawal', 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: normal !important;
+}
+
+[dir="rtl"] .font-serif {
+    font-family: 'Cairo', 'Tajawal', serif;
+}
+
+[dir="rtl"] .font-sans {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+}
+
+[dir="rtl"] .font-display {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+}
+
+::selection {
+    background-color: #decbaf;
+    color: #1a1715;
+}
+
+/* Hide scrollbar for tabs */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
